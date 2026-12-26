@@ -1,9 +1,10 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "e46aad7a0ce6";
-const GAME = "/_expo/static/js/web/index-4abd1ac3591ad37bb9a4278b2dd6d9c1.js";
+const VERSION = "8a7da9b54a45";
+const GAME = "/_expo/static/js/web/index-f5af0ab06c5e356993d226c492f93c96.js";
 const FILES = [
+  "./_expo/static/js/web/index-f5af0ab06c5e356993d226c492f93c96.js",
   "./assets/assets/photos/au-lamingtons.b68169ea2d1a84a48df24e5b86f45891.jpg",
   "./assets/assets/photos/au-meat-pie.2cb7c35ba7666728f4c0f7a6138a9d7f.jpg",
   "./assets/assets/photos/br-feijoada.635b0e31f32ce53492ab76a1f7bc9564.jpg",
@@ -61,8 +62,7 @@ const FILES = [
   "./assets/node_modules/@expo-google-fonts/nunito-sans/700Bold/NunitoSans_700Bold.d16d2c478d30947f35321066f798de6c.ttf",
   "./favicon.ico",
   "./icon-192.png",
-  "./manifest.json",
-  "./_expo/static/js/web/index-4abd1ac3591ad37bb9a4278b2dd6d9c1.js"
+  "./manifest.json"
 ];
 const PAGE = './index.html';
 const CACHE = PREFIX + VERSION;
