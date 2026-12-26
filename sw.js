@@ -1,10 +1,10 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "8a7da9b54a45";
-const GAME = "/_expo/static/js/web/index-f5af0ab06c5e356993d226c492f93c96.js";
+const VERSION = "60868d9c72f1";
+const GAME = "/_expo/static/js/web/index-a5ee2555233d9ee142a40b5c1746607f.js";
 const FILES = [
-  "./_expo/static/js/web/index-f5af0ab06c5e356993d226c492f93c96.js",
+  "./_expo/static/js/web/index-a5ee2555233d9ee142a40b5c1746607f.js",
   "./assets/assets/photos/au-lamingtons.b68169ea2d1a84a48df24e5b86f45891.jpg",
   "./assets/assets/photos/au-meat-pie.2cb7c35ba7666728f4c0f7a6138a9d7f.jpg",
   "./assets/assets/photos/br-feijoada.635b0e31f32ce53492ab76a1f7bc9564.jpg",
@@ -50,10 +50,13 @@ const FILES = [
   "./assets/assets/photos/us-hamburger.9424b55c993a6d4be63d8a865cdf5ceb.jpg",
   "./assets/assets/photos/us-mac-and-cheese.3a66362191a58fdf677c89aa0c920d29.jpg",
   "./assets/assets/photos/za-bobotie.ae9d736dabef7f3f9dc92e0de3d62cbf.jpg",
+  "./assets/assets/sounds/ding.a48b5da48d2d51342212a5e3c3120bb6.wav",
   "./assets/assets/sounds/drum-roll.e0552de189f3216c98dc46d8f3e54fa6.wav",
   "./assets/assets/sounds/fanfare.26faef67f350e808cb091a467bf84fe9.wav",
   "./assets/assets/sounds/lid-thud.bccf4215222205b365eabf8299dea996.wav",
+  "./assets/assets/sounds/oops.5fbd73304fe89e69ecbc4684b04209a9.wav",
   "./assets/assets/sounds/plop.6a33dae0f37cda329e6cf72576487476.wav",
+  "./assets/assets/sounds/tap.fa02acd17f475b2f10960703a9b7900c.wav",
   "./assets/node_modules/@expo-google-fonts/bodoni-moda/500Medium/BodoniModa_500Medium.4e909287a871b0ce4c3ba10cc87db20b.ttf",
   "./assets/node_modules/@expo-google-fonts/dynapuff/700Bold/DynaPuff_700Bold.cfaae8a849848b05ecbf14b22d88555a.ttf",
   "./assets/node_modules/@expo-google-fonts/jost/400Regular/Jost_400Regular.3ccf189874e82464a4233d9dccd41c97.ttf",
