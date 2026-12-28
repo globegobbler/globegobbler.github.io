@@ -1,10 +1,10 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "71177a44d7a7";
-const GAME = "/_expo/static/js/web/index-349024c6cf98a05f77d4b291b0788048.js";
+const VERSION = "933cf984f87b";
+const GAME = "/_expo/static/js/web/index-3881a841a390be19da5c53cc805f70fe.js";
 const FILES = [
-  "./_expo/static/js/web/index-349024c6cf98a05f77d4b291b0788048.js",
+  "./_expo/static/js/web/index-3881a841a390be19da5c53cc805f70fe.js",
   "./assets/assets/flags/au-grey.a0dca9798512d1075e6bd1fe85d0e296.png",
   "./assets/assets/flags/au-round.7140d5081b5a4921dd4cf6bd77dddc12.png",
   "./assets/assets/flags/au.da0b0d9023b0f9e7e882a7e9b434b572.png",
@@ -113,13 +113,16 @@ const FILES = [
   "./assets/assets/photos/us-gumbo.322997fb96bfb4a128d125b193809bf6.jpg",
   "./assets/assets/photos/us-hamburger.9424b55c993a6d4be63d8a865cdf5ceb.jpg",
   "./assets/assets/photos/us-mac-and-cheese.3a66362191a58fdf677c89aa0c920d29.jpg",
+  "./assets/assets/sounds/counter-bell.b6cef9d650f12759809a8712e5ef8ddd.wav",
   "./assets/assets/sounds/ding.a48b5da48d2d51342212a5e3c3120bb6.wav",
   "./assets/assets/sounds/drum-roll.e0552de189f3216c98dc46d8f3e54fa6.wav",
   "./assets/assets/sounds/fanfare.26faef67f350e808cb091a467bf84fe9.wav",
   "./assets/assets/sounds/lid-thud.bccf4215222205b365eabf8299dea996.wav",
   "./assets/assets/sounds/oops.5fbd73304fe89e69ecbc4684b04209a9.wav",
+  "./assets/assets/sounds/piano-chord.5e8343422fe2fd543f8a6ac6abea44f1.wav",
   "./assets/assets/sounds/plop.6a33dae0f37cda329e6cf72576487476.wav",
-  "./assets/assets/sounds/tap.fa02acd17f475b2f10960703a9b7900c.wav",
+  "./assets/assets/sounds/tap.5c546cb6b6a682ea4791cb341290dba9.wav",
+  "./assets/assets/sounds/uh-oh.b0f4f708d5a3f1908f4583d20c0fa637.wav",
   "./assets/node_modules/@expo-google-fonts/bodoni-moda/500Medium/BodoniModa_500Medium.4e909287a871b0ce4c3ba10cc87db20b.ttf",
   "./assets/node_modules/@expo-google-fonts/dynapuff/700Bold/DynaPuff_700Bold.cfaae8a849848b05ecbf14b22d88555a.ttf",
   "./assets/node_modules/@expo-google-fonts/jost/400Regular/Jost_400Regular.3ccf189874e82464a4233d9dccd41c97.ttf",
