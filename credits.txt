@@ -1,0 +1,387 @@
+Photo credits
+
+Every photo comes from Wikimedia Commons and was changed as its entry says. Each entry is named by country and dish.
+
+Japan/Ramen
+  File: jp-ramen.jpg
+  Title: Japanese Soba Noodles Tsuta
+  Author: othree
+  Source: https://commons.wikimedia.org/wiki/File:Japanese_Soba_Noodles_Tsuta_(2017-06-29_12.46.43_by_othree).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: resized
+
+Japan/Katsu curry
+  File: jp-katsu-curry.jpg
+  Title: Katsu Curry @ Sakura Ramen @ Paris
+  Author: Guilhem Vellut
+  Source: https://commons.wikimedia.org/wiki/File:Katsu_Curry,_Sakura_Ramen,_Paris_002.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: made smaller
+
+Japan/Sushi rolls
+  File: jp-sushi-rolls.jpg
+  Title: Maki Sushi Lunch
+  Author: Janet Hudson
+  Source: https://commons.wikimedia.org/wiki/File:Maki_Sushi_on_green_leaf_plate.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: made smaller; two printed marks on a chopstick painted out
+
+Mexico/Tacos
+  File: mx-tacos.jpg
+  Title: Beef taco
+  Author: Benoît Prieur
+  Source: https://commons.wikimedia.org/wiki/File:Disney_California_Adventure_Park--_beef_taco.JPG
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+Mexico/Enchiladas
+  File: mx-enchiladas.jpg
+  Title: Enchiladas at Ay Chihuahha Mexican Food on Commercial Drive, Vancouver, BC
+  Author: StoppedTime
+  Source: https://commons.wikimedia.org/wiki/File:Enchiladas_at_Ay_Chihuahha_Mexican_Food_on_Commercial_Drive,_Vancouver,_BC.jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+Mexico/Mole poblano
+  File: mx-mole-poblano.jpg
+  Title: Mole ejecutivo, Mazatlán, 28 de marzo de 2023 02
+  Author: El Nuevo Doge
+  Source: https://commons.wikimedia.org/wiki/File:Mole_ejecutivo,_Mazatl%C3%A1n,_28_de_marzo_de_2023_02.jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+Italy/Spaghetti with tomato sauce
+  File: it-spaghetti-with-tomato-sauce.jpg
+  Title: Spaghetti with a minimalist heirloom tomato and basil sauce
+  Author: naotakem
+  Source: https://commons.wikimedia.org/wiki/File:Spaghetti_with_a_minimalist_heirloom_tomato_and_basil_sauce.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Italy/Lasagne
+  File: it-lasagne.jpg
+  Title: Lasagne - stonesoup
+  Author: jules / stonesoup
+  Source: https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Italy/Risotto alla milanese
+  File: it-risotto-alla-milanese.jpg
+  Title: Sun-rice (11027684905)
+  Author: grobery from Milano, Italy
+  Source: https://commons.wikimedia.org/wiki/File:Sun-rice_(11027684905).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+India/Chana masala
+  File: in-chana-masala.jpg
+  Title: Chole Masala India
+  Author: Divya Kudua
+  Source: https://commons.wikimedia.org/wiki/File:Chole_Masala_India.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+India/Butter chicken
+  File: in-butter-chicken.jpg
+  Title: Butter chicken on steamed basmati rice, with grilled poppadum
+  Author: ppacificvancouver
+  Source: https://commons.wikimedia.org/wiki/File:Butter_chicken_on_steamed_basmati_rice,_with_grilled_poppadum.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+India/Biryani
+  File: in-biryani.jpg
+  Title: Hyderabadi Dum Ki Biryani
+  Author: Miansari66
+  Source: https://commons.wikimedia.org/wiki/File:Hyderabadi_Dum_Ki_Biryani.JPG
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+England/Fish and chips
+  File: gb-eng-fish-and-chips.jpg
+  Title: Fish and Chips in 2024 by Robbie Conceptuel
+  Author: Conceptuel
+  Source: https://commons.wikimedia.org/wiki/File:Fish_and_Chips_in_2024_by_Robbie_Conceptuel.png
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+England/Shepherd’s pie
+  File: gb-eng-shepherds-pie.jpg
+  Title: Shepherds pie - The Kew Greenhouse Cafe 2025-05-14
+  Author: Andy Li
+  Source: https://commons.wikimedia.org/wiki/File:Shepherds_pie_-_The_Kew_Greenhouse_Cafe_2025-05-14.jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+China/Egg fried rice
+  File: cn-egg-fried-rice.jpg
+  Title: Cantonese Rice @ Porte du Bonheur @ Montparnasse @ Paris (33894665242)
+  Author: Guilhem Vellut from Paris, France
+  Source: https://commons.wikimedia.org/wiki/File:Cantonese_Rice_@_Porte_du_Bonheur_@_Montparnasse_@_Paris_(33894665242).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped, resized and brightened
+
+China/Dumplings
+  File: cn-dumplings.jpg
+  Title: 牛肉餃子 dumpling December 2024
+  Author: SpotsDGZooa 662
+  Source: https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E6%9D%B1%E8%8E%9E_Dongguan_%E9%A6%99%E5%9C%92%E8%B7%AF_XiangYuan_Road_shop_%E6%B8%85%E7%9C%9F%E8%98%AD%E5%B7%9E%E7%89%9B%E8%82%89%E9%BA%B5_QingZhen_LanZhou_Beef_Noodle_Restaurant_%E7%89%9B%E8%82%89%E9%A4%83%E5%AD%90_dumpling_December_2024_R12S_12.jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+China/Mapo tofu
+  File: cn-mapo-tofu.jpg
+  Title: Mapo Tofu @ Saturne @ Paris (33518107254)
+  Author: Guilhem Vellut from Paris, France
+  Source: https://commons.wikimedia.org/wiki/File:Mapo_Tofu_@_Saturne_@_Paris_(33518107254).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+France/Crêpes
+  File: fr-crepes.jpg
+  Title: Crêpes à Lannion (38513)
+  Author: Syced
+  Source: https://commons.wikimedia.org/wiki/File:Cr%C3%AApes_%C3%A0_Lannion_(38513).jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+France/Ratatouille
+  File: fr-ratatouille.jpg
+  Title: Ratatouille
+  Author: Benoit5656
+  Source: https://commons.wikimedia.org/wiki/File:Ratatouille-Dish.jpg
+  Licence: Public domain, https://commons.wikimedia.org/wiki/File:Ratatouille-Dish.jpg
+  Changes: cropped and resized
+
+France/Beef bourguignon
+  File: fr-beef-bourguignon.jpg
+  Title: Beef Bourguignon (5376623256)
+  Author: jeffreyw
+  Source: https://commons.wikimedia.org/wiki/File:Beef_Bourguignon_(5376623256).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+United States/Hamburger
+  File: us-hamburger.jpg
+  Title: Cheeseburger With Lettuce, Tomato and Onion free creative commons (4006382370)
+  Author: D Sharon Pruitt (Pink Sherbet Photography)
+  Source: https://commons.wikimedia.org/wiki/File:Cheeseburger_With_Lettuce,_Tomato_and_Onion_free_creative_commons_(4006382370).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+United States/Mac and cheese
+  File: us-mac-and-cheese.jpg
+  Title: Cheese sauce
+  Author: Promixluvr
+  Source: https://commons.wikimedia.org/wiki/File:CHEESESAUCE.JPG
+  Licence: Public domain, https://commons.wikimedia.org/wiki/File:CHEESESAUCE.JPG
+  Changes: cropped and resized
+
+United States/Gumbo
+  File: us-gumbo.jpg
+  Title: Mmm... chicken gumbo with Andouille and tasso (6751505711)
+  Author: jeffreyw
+  Source: https://commons.wikimedia.org/wiki/File:Mmm..._chicken_gumbo_with_Andouille_and_tasso_(6751505711).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Jamaica/Jerk chicken
+  File: jm-jerk-chicken.jpg
+  Title: Jerk Chicken Plate - 4239908274
+  Author: naotakem
+  Source: https://commons.wikimedia.org/wiki/File:Jerk_Chicken_Plate_-_4239908274.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Spain/Tortilla española
+  File: es-tortilla-espanola.jpg
+  Title: Tortilla española con patatas y cebolla
+  Author: Juan Emilio Prades Bel
+  Source: https://commons.wikimedia.org/wiki/File:Tortilla_espa%C3%B1ola_con_patatas_y_cebolla.jpg
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes: cropped and resized
+
+Spain/Paella
+  File: es-paella.jpg
+  Title: Paella de marisco 01 (cropped) 4.3
+  Author: Manuel Martín Vicente
+  Source: https://commons.wikimedia.org/wiki/File:Paella_de_marisco_01_(cropped)_4.3.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized (on Wikimedia Commons its border had been removed before)
+
+Thailand/Pad thai
+  File: th-pad-thai.jpg
+  Title: Pad Thai 2018-05-29
+  Author: Index Librorum Permissorum
+  Source: https://commons.wikimedia.org/wiki/File:Pad_Thai_2018-05-29.jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+Thailand/Green curry
+  File: th-green-curry.jpg
+  Title: Green Curry, Kapunka Panoramas, Paris 002
+  Author: Guilhem Vellut from Paris, France
+  Source: https://commons.wikimedia.org/wiki/File:Green_Curry,_Kapunka_Panoramas,_Paris_002.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Thailand/Tom yum soup
+  File: th-tom-yum-soup.jpg
+  Title: Tom Yam Seafood (7145056425)
+  Author: LeonardKong
+  Source: https://commons.wikimedia.org/wiki/File:Tom_Yam_Seafood_(7145056425).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Morocco/Chicken tagine
+  File: ma-chicken-tagine.jpg
+  Title: Moroccan food-Chicken tagine with preserved lemons and olives-02
+  Author: Foodista
+  Source: https://commons.wikimedia.org/wiki/File:Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-02.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Morocco/Couscous with seven vegetables
+  File: ma-couscous-with-seven-vegetables.jpg
+  Title: Moroccan cuisine-Couscous with vegetables
+  Author: gatos.rojos
+  Source: https://commons.wikimedia.org/wiki/File:Moroccan_cuisine-Couscous_with_vegetables.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Germany/Käsespätzle
+  File: de-kasespatzle.jpg
+  Title: Käsespätzle 202512 KitzSKi
+  Author: Jan Sobotka
+  Source: https://commons.wikimedia.org/wiki/File:K%C3%A4sesp%C3%A4tzle_202512_KitzSKi.jpg
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes: cropped and resized
+
+Germany/Sauerbraten
+  File: de-sauerbraten.jpg
+  Title: 2017-05-23 Sauerbraten anagoria
+  Author: Anagoria
+  Source: https://commons.wikimedia.org/wiki/File:2017-05-23_Sauerbraten_anagoria.jpg
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Changes: cropped and resized
+
+Brazil/Pão de queijo
+  File: br-pao-de-queijo.jpg
+  Title: Pães de queijo
+  Author: Melsj
+  Source: https://commons.wikimedia.org/wiki/File:P%C3%A3es_de_queijo.jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+Brazil/Feijoada
+  File: br-feijoada.jpg
+  Title: Feijoada à brasileira 3
+  Author: Wilfredo Rodríguez (Wilfredor)
+  Source: https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_brasileira_3.jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+Australia/Meat pie
+  File: au-meat-pie.jpg
+  Title: Fast food meat pie
+  Author: Douglas Paul Perkins
+  Source: https://commons.wikimedia.org/wiki/File:Fast_food_meat_pie.jpg
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Changes: cropped and resized
+
+Australia/Lamingtons
+  File: au-lamingtons.jpg
+  Title: Lamingtons-2
+  Author: jules
+  Source: https://commons.wikimedia.org/wiki/File:Lamingtons-2.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Turkey/Köfte
+  File: tr-kofte.jpg
+  Title: Tarihi Sultanahmet Koftecisi
+  Author: LWYang
+  Source: https://commons.wikimedia.org/wiki/File:Tarihi_Sultanahmet_Koftecisi.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Turkey/Mantı
+  File: tr-manti.jpg
+  Title: Mantı
+  Author: Nérostrateur
+  Source: https://commons.wikimedia.org/wiki/File:Mant%C4%B1.jpg
+  Licence: CC BY 2.5, https://creativecommons.org/licenses/by/2.5/
+  Changes: cropped and resized
+
+Peru/Lomo saltado
+  File: pe-lomo-saltado.jpg
+  Title: Lomo Saltado
+  Author: HugoMon
+  Source: https://commons.wikimedia.org/wiki/File:Lomo_Saltado.JPG
+  Licence: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
+  Changes: cropped and resized
+
+Peru/Ají de gallina
+  File: pe-aji-de-gallina.jpg
+  Title: Ají De Gallina
+  Author: Sandip Bhattacharya from Toronto, Canada
+  Source: https://commons.wikimedia.org/wiki/File:Aj%C3%AD_De_Gallina.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Canada/Poutine
+  File: ca-poutine.jpg
+  Title: La Banquise Poutine
+  Author: Yuri Long
+  Source: https://commons.wikimedia.org/wiki/File:La_Banquise_Poutine.jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Canada/Bannock
+  File: ca-bannock.jpg
+  Title: Inuit bannock
+  Author: CambridgeBayWeather
+  Source: https://commons.wikimedia.org/wiki/File:Inuit_bannock.JPG
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: cropped and resized; this changed photo has the same licence
+
+Canada/Butter tarts
+  File: ca-butter-tarts.jpg
+  Title: Butter tarts on cutting board
+  Author: Rob Campbell
+  Source: https://commons.wikimedia.org/wiki/File:Butter_tarts_on_cutting_board(8293490785).jpg
+  Licence: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+  Changes: cropped and resized
+
+Israel/Shakshuka
+  File: il-shakshuka.jpg
+  Title: Shakshuka
+  Author: Jarosław Ceborski
+  Source: https://commons.wikimedia.org/wiki/File:Shakshuka_(Unsplash).jpg
+  Licence: CC0, https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: cropped and resized
+
+Israel/Sabich
+  File: il-sabich.jpg
+  Title: Sabich
+  Author: Gilabrand
+  Source: https://commons.wikimedia.org/wiki/File:Sabich.jpg
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: cropped and resized; this changed photo has the same licence
+
+Israel/Israeli salad
+  File: il-israeli-salad.jpg
+  Title: Vegetable Salad
+  Author: Sharon Gefen
+  Source: https://commons.wikimedia.org/wiki/File:Vegetable_Salad.jpg
+  Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: cropped and resized; this changed photo has the same licence
+
+Ethiopia/Doro wat with injera
+  File: et-doro-wat-with-injera.jpg
+  Title: Ethiopian wat
+  Author: stu_spivack
+  Source: https://commons.wikimedia.org/wiki/File:Ethiopian_wat.jpg
+  Licence: CC BY-SA 2.0, https://creativecommons.org/licenses/by-sa/2.0/
+  Changes: cropped and resized; this changed photo has the same licence

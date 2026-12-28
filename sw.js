@@ -1,14 +1,17 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "c9f1877796d6";
-const GAME = "/_expo/static/js/web/index-d94ac27e9cf3226358e07b79506152aa.js";
+const VERSION = "4a022fcc958e";
+const GAME = "/_expo/static/js/web/index-e5e39a042b1bd47b744b45c874bc31a8.js";
 const FILES = [
-  "./_expo/static/js/web/index-d94ac27e9cf3226358e07b79506152aa.js",
+  "./_expo/static/js/web/index-e5e39a042b1bd47b744b45c874bc31a8.js",
   "./assets/assets/photos/au-lamingtons.b68169ea2d1a84a48df24e5b86f45891.jpg",
   "./assets/assets/photos/au-meat-pie.2cb7c35ba7666728f4c0f7a6138a9d7f.jpg",
   "./assets/assets/photos/br-feijoada.635b0e31f32ce53492ab76a1f7bc9564.jpg",
   "./assets/assets/photos/br-pao-de-queijo.cfc2fb9adad66f7b9df63ce5f1f79d86.jpg",
+  "./assets/assets/photos/ca-bannock.dd4c981bc14b3223ed77a03ef24dca92.jpg",
+  "./assets/assets/photos/ca-butter-tarts.f3d0e3ccb4755d08a3c12e4dcb5e4e57.jpg",
+  "./assets/assets/photos/ca-poutine.2e5de4a4991698006353949ae6e0cffa.jpg",
   "./assets/assets/photos/cn-dumplings.fcab071074e56c7066a6eac44245a1e1.jpg",
   "./assets/assets/photos/cn-egg-fried-rice.7c50b102ed43b61240074bfba8582e76.jpg",
   "./assets/assets/photos/cn-mapo-tofu.39ffb721a9da023969e2d28fea665145.jpg",
@@ -22,6 +25,9 @@ const FILES = [
   "./assets/assets/photos/fr-ratatouille.430ab2b56732adec99d691c952bd7360.jpg",
   "./assets/assets/photos/gb-eng-fish-and-chips.f5a18f1d0f21c3acdb9c92a6a0258c57.jpg",
   "./assets/assets/photos/gb-eng-shepherds-pie.2c0dc87d126202fc7ce5000ef95f2de9.jpg",
+  "./assets/assets/photos/il-israeli-salad.058d6dbaa2dcac33606c4e8155f77076.jpg",
+  "./assets/assets/photos/il-sabich.ec609170b879d948b8069c4ea8ae0e22.jpg",
+  "./assets/assets/photos/il-shakshuka.c209d8decd6e4028f0eab92dde55417b.jpg",
   "./assets/assets/photos/in-biryani.80d84b70b05adcf98fe8e502a113f6cd.jpg",
   "./assets/assets/photos/in-butter-chicken.8f13491da911aae8a3d3881f8a3204e7.jpg",
   "./assets/assets/photos/in-chana-masala.101feefe81f1eddc60a53dc3f882dc60.jpg",
@@ -32,8 +38,6 @@ const FILES = [
   "./assets/assets/photos/jp-katsu-curry.d6ac5b29493920ec7c81d612c86cf852.jpg",
   "./assets/assets/photos/jp-ramen.c14d033ceddfa5ec2f3eccaa8eae2386.jpg",
   "./assets/assets/photos/jp-sushi-rolls.787b37172ed1658d4817668161af2ec4.jpg",
-  "./assets/assets/photos/lb-kibbeh.87e1a7fb4a43a07b9fb59056a2358006.jpg",
-  "./assets/assets/photos/lb-tabbouleh.69e267dcb6a921388e40d63e342dd113.jpg",
   "./assets/assets/photos/ma-chicken-tagine.696ce66905b54feaf12e6b90b7675e30.jpg",
   "./assets/assets/photos/ma-couscous-with-seven-vegetables.bf893c2a4d9b65c450fa917b876233a0.jpg",
   "./assets/assets/photos/mx-enchiladas.0819b2dc1cbed518dce26359171fab25.jpg",
@@ -49,7 +53,6 @@ const FILES = [
   "./assets/assets/photos/us-gumbo.322997fb96bfb4a128d125b193809bf6.jpg",
   "./assets/assets/photos/us-hamburger.9424b55c993a6d4be63d8a865cdf5ceb.jpg",
   "./assets/assets/photos/us-mac-and-cheese.3a66362191a58fdf677c89aa0c920d29.jpg",
-  "./assets/assets/photos/za-bobotie.ae9d736dabef7f3f9dc92e0de3d62cbf.jpg",
   "./assets/assets/sounds/ding.a48b5da48d2d51342212a5e3c3120bb6.wav",
   "./assets/assets/sounds/drum-roll.e0552de189f3216c98dc46d8f3e54fa6.wav",
   "./assets/assets/sounds/fanfare.26faef67f350e808cb091a467bf84fe9.wav",
@@ -63,6 +66,7 @@ const FILES = [
   "./assets/node_modules/@expo-google-fonts/jost/600SemiBold/Jost_600SemiBold.50dcc642bc107b54d474ab83800ac187.ttf",
   "./assets/node_modules/@expo-google-fonts/nunito-sans/400Regular/NunitoSans_400Regular.9a446df4acd337a0803b98608aab1e66.ttf",
   "./assets/node_modules/@expo-google-fonts/nunito-sans/700Bold/NunitoSans_700Bold.d16d2c478d30947f35321066f798de6c.ttf",
+  "./credits.txt",
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json"
