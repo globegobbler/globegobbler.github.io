@@ -1,7 +1,7 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "ce58b790ba3a";
+const VERSION = "71177a44d7a7";
 const GAME = "/_expo/static/js/web/index-349024c6cf98a05f77d4b291b0788048.js";
 const FILES = [
   "./_expo/static/js/web/index-349024c6cf98a05f77d4b291b0788048.js",
@@ -126,7 +126,6 @@ const FILES = [
   "./assets/node_modules/@expo-google-fonts/jost/600SemiBold/Jost_600SemiBold.50dcc642bc107b54d474ab83800ac187.ttf",
   "./assets/node_modules/@expo-google-fonts/nunito-sans/400Regular/NunitoSans_400Regular.9a446df4acd337a0803b98608aab1e66.ttf",
   "./assets/node_modules/@expo-google-fonts/nunito-sans/700Bold/NunitoSans_700Bold.d16d2c478d30947f35321066f798de6c.ttf",
-  "./credits.txt",
   "./favicon.ico",
   "./icon-192.png",
   "./manifest.json"
