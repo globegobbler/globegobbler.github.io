@@ -1,6 +1,6 @@
 {
-  "name": "Food game (test)",
-  "short_name": "Food game",
+  "name": "Globe Gobbler",
+  "short_name": "Globe Gobbler",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

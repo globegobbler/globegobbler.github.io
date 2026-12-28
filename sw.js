@@ -1,7 +1,7 @@
 // Keeps the whole game on the phone, so it opens with no internet, and always as one whole build.
 // tools/build-web.mjs fills in the names in capitals.
 const PREFIX = 'food-game-';
-const VERSION = "60868d9c72f1";
+const VERSION = "1dfed9c23bc7";
 const GAME = "/_expo/static/js/web/index-a5ee2555233d9ee142a40b5c1746607f.js";
 const FILES = [
   "./_expo/static/js/web/index-a5ee2555233d9ee142a40b5c1746607f.js",
